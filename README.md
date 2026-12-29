@@ -2,6 +2,8 @@
 
 I build AI systems that do real work on their own: they make videos, check facts and run agents with limits.
 
+**I build all of it on an iPad.** No laptop, no desktop.
+
 I came to tech from three summers of door-to-door sales, so I care about one question: **does it work for a real person?**
 
 ## What I'm building
